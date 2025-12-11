@@ -1,6 +1,6 @@
 package Enums;
 
-public enum nivelCurso{
+public enum NivelCurso{
     BASICO,
     INTERMEDIARIO,
     AVANCADO;

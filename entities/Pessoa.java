@@ -48,7 +48,6 @@ public abstract class Pessoa {
         this.telefone = telefone;
     }
 
-    // toString sobrescrito
     @Override
     public String toString() {
         return "ID: " + id +
