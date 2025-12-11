@@ -1,6 +1,6 @@
 package Enums;
 
-public enum statusMatriculas{
+public enum StatusMatricula {
     ATIVA,
     CANCELADA,
     CONCLUIDA;
